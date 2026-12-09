@@ -364,6 +364,7 @@ window.MENU = {
 
 <script src="menu-config.js"></script>
 <script>
+function ARNUM(n){var d="٠١٢٣٤٥٦٧٨٩";return String(n).padStart(2,"0").split("").map(function(c){return d[+c];}).join("");}
 function boot(M) {
   M = M || {};
   var B = M.brand || {};
@@ -469,7 +470,7 @@ function boot(M) {
     for (var k in vars) sec.style.setProperty(k, vars[k]);
 
     var head = t("div", "cat-h");
-    head.appendChild(t("p", "kicker", ("0" + (ci + 1)).slice(-2) + " · " + (cat.kicker || cat.name)));
+    head.appendChild(t("p", "kicker", ARNUM(ci + 1) + " · " + (cat.kicker || cat.name)));
     head.appendChild(t("h2", null, cat.name));
     if (cat.sub) head.appendChild(t("p", "cat-sub", cat.sub));
     sec.appendChild(head);
