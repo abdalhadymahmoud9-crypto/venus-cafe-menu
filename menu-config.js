@@ -1,12 +1,7 @@
-/* ─────────────────────────────────────────────────────────────
-   إعدادات الخادم — هنا بس بتتظبط، ومش بتتلمس تاني.
-   سيبها فاضية وهيشتغل المنيو من البيانات المكتوبة جوه index.html
-   (يعني الصفحة عمرها ما تطلع بيضا حتى لو الخادم وقع).
-   ───────────────────────────────────────────────────────────── */
 window.MENU_BACKEND = {
-  mode: "firebase",        // "firebase" أو "mock" (mock للتجربة المحلية بس)
-  projectId: "waha-menu-f99e9",           // مثال: waha-menu
-  apiKey: "AIzaSyC8SbMVWYw58y_Nkl39YtRXM1PzWOvcrq8",              // مفتاح الويب من إعدادات Firebase
-  shopId: "chef-hassan",          // معرّف المكان، حروف إنجليزي صغيرة
+  mode: "firebase",
+  projectId: "waha-menu-f99e9",
+  apiKey: "AIzaSyC8SbMVWYw58y_Nkl39YtRXM1PzWOvcrq8",
+  shopId: "venus-cafe",
   mockBase: "http://localhost:8787"
 };
